@@ -20,7 +20,7 @@ This scene simply contains a red cube with a script attached to it that prints t
 An even more detailed description on the execution order of Unity callbacks can be found in [this Unity thread](https://forum.unity.com/threads/a-comprehensive-guide-to-the-execution-order-of-unity-event-functions.1381647/)
 ### 01-TargetFollower
 
-![](imgs/scripting-01-target-follower.gif)
+![](https://github.com/francescoStrada/Unity-Course-Lectures/blob/master/docs/scripting/imgs/scripting-01-target-follower.gif)
 
 This scene shows a following behaviour scripted in the file, *TargetFollowe.cs*. The MonoBehaviour collects the referenced object from the Target property in the script and then follows rotating and moving with according to the other properties of the script.
 
