@@ -3,7 +3,7 @@ Welcome to the Unity-Course-Lectures wiki!
 The project and exercise material are structured around several key topics of virtual reality development, specifically done in Unity. Follow the links below to visit the dedicated pages of each topic, where you will find details of the educational material and the explanation of the exercises.
 
 - [[Scripting]]
-- [Physics - TBD]
+- [Physics - TBD]()
 - [Scripting Interactions - TBD]
 - [Animations - TBD]
 - [NPCs - TBD]
