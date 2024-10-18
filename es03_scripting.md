@@ -24,7 +24,7 @@ An even more detailed description on the execution order of Unity callbacks can 
 
 This scene shows a following behaviour scripted in the file, *TargetFollowe.cs*. The MonoBehaviour collects the referenced object from the Target property in the script and then follows rotating and moving with according to the other properties of the script.
 
-![](imgs/scripting-01-target-follower-script.png)
+![](https://github.com/francescoStrada/Unity-Course-Lectures/blob/master/docs/scripting/imgs/scripting-01-target-follower-script.png)
 
 ### 02-DeltaTime
 
@@ -34,7 +34,7 @@ A further explanation of this concept, and other examples are detailed also in [
 
 ### 03-Keyboard-GetKey
 
-![](imgs/scripting-03-get-key.gif)
+![](https://github.com/francescoStrada/Unity-Course-Lectures/blob/master/docs/scripting/imgs/scripting-03-get-key.gif)
 
 This scene shows how to use the [Input](https://docs.unity3d.com/ScriptReference/Input.html) class and specifically the [GetKey()](https://docs.unity3d.com/ScriptReference/Input.GetKey.html) function to detect input from the keyboard and act accordingly. In this action the example is very simple: the color of each cube is randomly assigned, using the [Random](https://docs.unity3d.com/ScriptReference/Random.html) class:
 
@@ -52,7 +52,7 @@ private void ChangeColor()
 
 ### 04-KeyBoard-Input-Movement
 
-![](imgs/scripting-04-input-movement.gif)
+![](https://github.com/francescoStrada/Unity-Course-Lectures/blob/master/docs/scripting/imgs/scripting-04-input-movement.gif)
 
 This scene demonstrates how to read directional input from either WASD or arrow keys. The cubes on the left have their movement continuously updated in order to maintain changes. The cubes on the right are translated from their original starting position based on the input read either through Input.GetKey() or Input.GetAxis(). This is to show how the input read through the first method is simply a boolean which can be either true or false. On the contrary, using the GetAxis() method the read input gradually increases and decreases from one of the extremes -1 or 1 to the rest value of 0.    
 
@@ -65,7 +65,7 @@ TBD
 
 The objective of the exercise is to recreate the scene which can be found in **"\_ClassExercise/ThirdPersonController/ThirdPersonController"**. It implements a simple ThridPersonController behaviour which controls the character using the WASD keyboard input. The position of the yellow sphere is randomly assigned at startup and whenever the character reaches it a new random position is assigned. 
 
-![](imgs/scripting-exercise.gif)
+![](https://github.com/francescoStrada/Unity-Course-Lectures/blob/master/docs/scripting/imgs/scripting-exercise.gif)
 
 I suggest you try to build it from scratch limiting the times you look at the completed scripts, but if you get stuck, give a glimpse to the functioning script.
 
@@ -78,7 +78,7 @@ The first thing to do is create an environment in which the character can move. 
 
 - a game object representing a character, in the example this is achieved simply with an empty containing two cylinders. **The Yellow cylinder is aligned with the empty Forward vector.**
 
-![](imgs/scripting-exercise-character.png)
+![](https://github.com/francescoStrada/Unity-Course-Lectures/blob/master/docs/scripting/imgs/scripting-exercise-character.png)
 
 - some obstacles to make the movement more challenging. In the example scene they are created using simple cubes combined together.
 
