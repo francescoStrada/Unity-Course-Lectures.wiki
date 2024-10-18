@@ -1,3 +1,3 @@
-## [ES03 - Scripting](es03-scripting)
+## [ES03 - Scripting](es03_scripting)
 ### [Exercise]()
 
