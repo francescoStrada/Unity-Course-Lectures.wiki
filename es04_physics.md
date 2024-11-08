@@ -19,7 +19,7 @@ All the videos refer to scenes and scripts contained in the "Assets/\_Physics" f
 
 ### 00-Rigidbodies
 
-![](imgs/physics-00-rigidbodies.gif)
+![](https://github.com/francescoStrada/Unity-Course-Lectures/blob/master/docs/physics/imgs/physics-00-rigidbodies.gif)
 
 In this scene it is possible to see several stations (delimited by the white square perimeter) each showing a different behaviour associated with the Rigidbody component. In order, from left to right:
 
