@@ -2,7 +2,7 @@
 
 An introduction to the main concepts associated with Scripting are covered in [this](https://youtube.com/playlist?list=PLk0p6RIhmcflK_474ACvIo4MsL6yl-09b) YouTube playlist.
 
-On this page, you can find an overview of the [project contents](docs/scripting/scripting.md#Project Material) seen in the video.
+On this page, you can find an overview of the [project contents](es03_scripting#Project Material) seen in the video.
 
 ## Project Material
 
