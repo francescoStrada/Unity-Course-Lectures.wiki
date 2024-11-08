@@ -9,11 +9,12 @@ On this page, you can find an overview of the [project contents](docs/scripting/
 All the videos refer to scenes and scripts contained in the "Assets/_Scripting" folder.  
 
 - [00-Callbacks-Debug](es03_scripting#00-Callbacks-Debug)
-- [01-TargetFollower](scripting.md#01-TargetFollower)
-- [02-DeltaTime](scripting.md#02-DeltaTime)
-- [03-Keyboard-GetKey](scripting.md#03-Keyboard-GetKey)
-- [04-KeyBoard-Input-Movement](scripting.md#04-KeyBoard-Input-Movement)
-- [05-Camera-Independent-Movement](scripting.md#05-Camera-Independent-Movement)
+- [01-TargetFollower](es03_scripting#01-TargetFollower)
+- [02-DeltaTime](es03_scripting#02-DeltaTime)
+- [03-Keyboard-GetKey](es03_scripting#03-Keyboard-GetKey)
+- [04-KeyBoard-Input-Movement](es03_scripting#04-KeyBoard-Input-Movement)
+- [05-Camera-Independent-Movement](es03_scripting#05-Camera-Independent-Movement)
+
 ### 00-Callbacks-Debug
 
 This scene simply contains a red cube with a script attached to it that prints to the editor console, using the Debug.Log(), the different [Unity callbacks](https://docs.unity3d.com/Manual/ExecutionOrder.html).  
