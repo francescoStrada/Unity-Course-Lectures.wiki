@@ -2,17 +2,18 @@
 
 An introduction to the main concepts associated with Physics simulations in Unity are covered in [this](https://youtube.com/playlist?list=PLk0p6RIhmcfnrVFCpKnPvYr6SZqTEiTAx) YouTube playlist.
 
-In this page you can find an overview of the [project contents](docs/physics/physics.md#Project Material) seen in the video and an [exercise](physics.md#Exercise) to practice the acquired knowledge. 
+In this page you can find an overview of the [project contents](es04_physics#Project-Material).
+
 ## Project Material
 
 All the videos refer to scenes and scripts contained in the "Assets/\_Physics" folder.  
 
-- [00-Rigidbodies](physics.md#00-Rigidbodies)
-- [01-Colliders](physics.md#01-Colliders)
-- [02-Joints](physics.md#02-Joints)
-- [03-Explosions](physics.md#03-Explosions)
-- [04-Rigidbody-Movement](physics.md#04-Rigidbody-Movement)
-- [05-Collision-Matrix](physics.md#05-Collision-Matrix)
+- [00-Rigidbodies](es04_physics#00-Rigidbodies)
+- [01-Colliders](es04_physics#01-Colliders)
+- [02-Joints](es04_physics#02-Joints)
+- [03-Explosions](es04_physics#03-Explosions)
+- [04-Rigidbody-Movement](es04_physics#04-Rigidbody-Movement)
+- [05-Collision-Matrix](es04_physics#05-Collision-Matrix)
 
 <blockquote class="callout callout_default" theme="">
 <p>Most of the scenes in the Physics collection are intended to be viewed from the <b>Scene</b> tab of the Unity Editor as the Camera is not correctly positioned. Thus, simply press play in the editor and then navigate the environment in the <b>Scene</b> view.</p> </blockquote>
