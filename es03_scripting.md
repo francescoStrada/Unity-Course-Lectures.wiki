@@ -8,7 +8,7 @@ On this page, you can find an overview of the [project contents](docs/scripting/
 
 All the videos refer to scenes and scripts contained in the "Assets/_Scripting" folder.  
 
-- [00-Callbacks-Debug](scripting.md#00-Callbacks-Debug)
+- [00-Callbacks-Debug](es03_scripting#00-Callbacks-Debug)
 - [01-TargetFollower](scripting.md#01-TargetFollower)
 - [02-DeltaTime](scripting.md#02-DeltaTime)
 - [03-Keyboard-GetKey](scripting.md#03-Keyboard-GetKey)
