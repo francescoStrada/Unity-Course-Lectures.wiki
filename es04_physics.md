@@ -30,7 +30,7 @@ In this scene it is possible to see several stations (delimited by the white squ
 
 ### 01-Colliders
 
-![](imgs/physics-01-colliders.gif)
+![](https://github.com/francescoStrada/Unity-Course-Lectures/blob/master/docs/physics/imgs/physics-01-colliders.gif)
 
 As a general reference to the concepts associated with physics simulation and collisions, give a read to the Unity Manual [page](https://docs.unity3d.com/Manual/CollidersOverview.html).
 
@@ -43,18 +43,18 @@ As in the previous scene, this contains a series of "areas" displaying different
 
 ### 02-Joints
 
-![](imgs/physics-02-joints.gif)
+![](https://github.com/francescoStrada/Unity-Course-Lectures/blob/master/docs/physics/imgs/physics-02-joints.gif)
 
 Here we display the behaviours of the different [Joints](https://docs.unity3d.com/Manual/Joints.html) available in Unity. From left to right we see [Fixed Joints](https://docs.unity3d.com/Manual/class-FixedJoint.html), [Hindge Joints](https://docs.unity3d.com/Manual/class-HingeJoint.html)and [Spring Joints](https://docs.unity3d.com/Manual/class-SpringJoint.html). For further details on the scene refer to the associated YouTube [video](https://youtu.be/zqEQGy88Ftw).  
 ### 03-Explosions
 
-![](imgs/physics-03-explosions.gif)
+![](https://github.com/francescoStrada/Unity-Course-Lectures/blob/master/docs/physics/imgs/physics-03-explosions.gif)
 
 This scene shows how Rigidbodies can be controlled via scripting using the functions available in the [Rigidbody class](https://docs.unity3d.com/ScriptReference/Rigidbody.html). To run the scene, press Play, make sure to gain input control by pressing with the cursor inside the Game window and **press Spacebar**. You will see an explosion of cubes!
 
 This is achieved through the CubeOfCubesDetonators.cs script (available in \_Physics/Scripts folder) attached to the different CubeOfCubes prefab.
 
-![](imgs/physics-03-explosions-component.png)
+![](https://github.com/francescoStrada/Unity-Course-Lectures/blob/master/docs/physics/imgs/physics-03-explosions-component.png)
 
 The script get a reference to all child Rigidbodies and then when the Spacebar key is pressed it invokes the custom method Detonate:
 
@@ -71,7 +71,7 @@ private void Detonate()
 By cycling through each Rigidbody reference, it sets it to isKinematic = false to ensure that its movement will be driven by the Physics simulation and then applies an explosive force using the method [AddExplosionForce](https://docs.unity3d.com/ScriptReference/Rigidbody.AddExplosionForce.html). The method receives as input: (1) a value for the force to be applied (DetonationForce variable), (2) a position identifying the center of the sphere within which the explosion has its effect (transform.position, i.e., the center of the cube) and (3) the the radius of the sphere within which the explosion has its effect (Radius variable)
 ### 04-Rigidbody-Movement
 
-![](imgs/physics-04-rigidbody-movement.gif)
+![](https://github.com/francescoStrada/Unity-Course-Lectures/blob/master/docs/physics/imgs/physics-04-rigidbody-movement.gif)
 
 This scene demonstrates how Rigidbody components can be moved (using the appropriate methods) to control a "physics sensitive" character controller which in the scene is the GameObject named "RigidBody_ThirdPersonMovement". Generally speaking, the controller moves using the function [Rigidbody.Move()](https://docs.unity3d.com/ScriptReference/Rigidbody.Move.html). 
 
@@ -82,8 +82,8 @@ You can compare another character controller by activating in the hierarchy the 
 This controller moves using the [CharacterController](https://docs.unity3d.com/Manual/class-CharacterController.html) component which is mainly used for third-person or first-person player control that does not make use of Rigidbody physics.
 ### 05-Collision-Matrix
 
-![](imgs/physics-05-collision-matrix.gif)
+![](https://github.com/francescoStrada/Unity-Course-Lectures/blob/master/docs/physics/imgs/physics-05-collision-matrix.gif)
 
 This scene is the same as the previous but the purple cubes are assigned to a specific [Layer](https://docs.unity3d.com/Manual/Layers.html) named *NoCollision* which prevents objects to collide with them. This is achieved by setting the [**collision matrix**](https://docs.unity3d.com/Manual/LayerBasedCollision.html) which can be accessed in the Unity menu bar, go to **Edit** > **Project Settings**, then select the **Physics** category to open the [Physics](https://docs.unity3d.com/Manual/class-PhysicsManager.html) window. From there scroll down and you can select which layers on the Collision Matrix will interact with the other layers by checking them.
 
-![](imgs/physics-05-collision-matrix-example.png)
+![](https://github.com/francescoStrada/Unity-Course-Lectures/blob/master/docs/physics/imgs/physics-05-collision-matrix-example.png)
