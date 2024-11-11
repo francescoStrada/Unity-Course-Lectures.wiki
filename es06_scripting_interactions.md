@@ -4,7 +4,7 @@ An introduction to the main concepts associated with scripting interactions in U
 
 In this page you can find an overview of the [project contents](#project-material) seen in the videos. 
 
-# Project Material
+## Project Material
 
 All the videos refer to scenes and scripts contained in the "Assets/\_Scripting" folder.
 
