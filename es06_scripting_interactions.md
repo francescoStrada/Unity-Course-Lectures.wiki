@@ -15,7 +15,8 @@ All the videos refer to scenes and scripts contained in the "Assets/\_Scripting"
 
 ### 06-OnCollision
 
-TBD
+![](https://github.com/francescoStrada/Unity-Course-Lectures/blob/master/docs/interactions/imgs/interactions-00-oncollision.gif)
+
 ### 07-OnTrigger
 
 TBD
